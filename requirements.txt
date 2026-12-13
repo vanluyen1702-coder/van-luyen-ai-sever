@@ -1,4 +1,8 @@
 
 fastapi
-uvicorn
+uvicorn[standard]
 python-multipart
+fal-client
+httpx
+imageio-ffmpeg
+pydantic
